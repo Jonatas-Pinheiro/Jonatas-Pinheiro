@@ -66,6 +66,11 @@ Os exercícios envolvem a aplicação de conceitos fundamentais, contribuindo pa
 │  04 / CONTATO                                │
 └──────────────────────────────────────────────┘
 ```
-*Entre em contato comigo pelo meu e-mail institucional:* francisco.granja6@aluno.ce.gov.br
 
+### ◈ Vamos conversar?
+
+Estou disponível para contatos, oportunidades de aprendizado, colaboração em projetos e troca de conhecimentos.
+
+**✉ E-mail institucional:**  
+francisco.granja6@aluno.ce.gov.br
 

@@ -88,7 +88,7 @@ Estou disponível para contatos, oportunidades de aprendizado, colaboração em 
 **✉ E-mail institucional:**  
 francisco.granja6@aluno.ce.gov.br
 
-<p align="center">
+<p align="left">
   <a href="mailto:francisco.granja6@aluno.ce.gov.br">
     <img src="https://img.shields.io/badge/CONTATO-1e3f66?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar e-mail">
   </a>

@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <code>ESTUDANTE · DESENVOLVIMENTO</code>
+  <code>ESTUDANTE · DESENVOLVIMENTO · CRISTÃO</code>
 </p>
 
 ---
@@ -19,14 +19,18 @@
 └──────────────────────────────────────────────┘
 ```
 
-Bem-vindo(a) ao meu perfil do GitHub! Sou Jônatas Pinheiro, estudante do Ensino Médio em um curso Técnico Integrado em Desenvolvimento de Sistemas da escola em que estudo. Utilizo este espaço para compartilhar meus projetos e registrar minha evolução na área de Tecnologia da Informação.
+Bem-vindo(a) ao meu perfil do GitHub! Sou Jônatas Pinheiro, sou cristão e estudante do Ensino Médio em um curso Técnico Integrado em Desenvolvimento de Sistemas da escola em que estudo. Utilizo este espaço para compartilhar meus projetos e registrar minha evolução na área de Tecnologia da Informação.
+
+Sou uma pessoa amigável e consigo trabalhar em cooperação com outras pessoas de forma saudável. Além disso, tenho disposição para sempre continuar aprendendo e ouvidos abertos para escutar a opinião de outra pessoa ou também uma correção/exortação.
+
+Pretendo sempre a cada dia melhorar minhas habilidades, a fim de sempre poder ajudar outras pessoas no que precisarem.
 
 ```text
 ┌──────────────────────────────────────────────┐
 │  02 / ESTUDANDO                              │
 └──────────────────────────────────────────────┘
 ```
-
+Atualmente estou estudando as seguintes tecnologias e ferramentas no qual a maior parte eu aprendo no curso técnico integrado à minha escola, enquanto algumas eu aprendo em casa, através das minhas pesquisas e vontade de aprender mais.
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-FFFFFF?style=for-the-badge&logo=html5&logoColor=000000" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-FFFFFF?style=for-the-badge&logo=css3&logoColor=000000" alt="CSS3">
@@ -46,19 +50,16 @@ Bem-vindo(a) ao meu perfil do GitHub! Sou Jônatas Pinheiro, estudante do Ensino
 Desenvolvido em conjunto com meu professor. Sou responsável pelo desenvolvimento do front-end, enquanto ele trabalha no back-end.
 **Repositório:** [projeto-de-controle-de-refeitorio](https://github.com/Jonatas-Pinheiro/projeto-de-controle-de-refeitorio)
 
-### Atividades de Portugol e Python:
+### Atividades de Lógica de Progamação com Portugol e Python:
 
 Essas são as atividades práticas que minha professora do curso técnico passou, à medida que o conteúdo foi avançando.
 **Repositório:** [atividades-logica-de-progamacao](https://github.com/Jonatas-Pinheiro/atividades-logica-de-progamacao)
 
 ```text
 ┌──────────────────────────────────────────────┐
-│  04 / ESTATÍSTICAS                            │
+│  04 / CONTATO                                │
 └──────────────────────────────────────────────┘
 ```
+*Entre em contato comigo pelo meu e-mail institucional:* francisco.granja6@aluno.ce.gov.br
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jonatas-Pinheiro&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&locale=pt-br" height="165" alt="Estatísticas do GitHub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonatas-Pinheiro&layout=compact&langs_count=5&bg_color=00000000&title_color=FFFFFF&text_color=FFFFFF&hide_border=true&locale=pt-br" height="165" alt="Linguagens mais utilizadas">
-</p>
 

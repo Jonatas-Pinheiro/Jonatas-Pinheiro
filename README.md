@@ -45,15 +45,21 @@ Atualmente estou estudando as seguintes tecnologias e ferramentas no qual a maio
 └──────────────────────────────────────────────┘
 ```
 
-### Projeto de Gestão de Alimentação
+### ◈ Projeto de Gestão de Alimentação
 
-Desenvolvido em conjunto com meu professor. Sou responsável pelo desenvolvimento do front-end, enquanto ele trabalha no back-end.
-**Repositório:** [projeto-de-controle-de-refeitorio](https://github.com/Jonatas-Pinheiro/projeto-de-controle-de-refeitorio)
+Sistema desenvolvido em parceria com meu professor, com o objetivo de aplicar conhecimentos de desenvolvimento de sistemas em um projeto prático. Sou responsável pela construção e implementação do **front-end**, trabalhando na interface e na experiência do usuário, enquanto meu professor conduz o desenvolvimento do **back-end**.
 
-### Atividades de Lógica de Progamação com Portugol e Python:
+**↳ Repositório:** [projeto-de-controle-de-refeitorio](https://github.com/Jonatas-Pinheiro/projeto-de-controle-de-refeitorio)
 
-Essas são as atividades práticas que minha professora do curso técnico passou, à medida que o conteúdo foi avançando.
-**Repositório:** [atividades-logica-de-progamacao](https://github.com/Jonatas-Pinheiro/atividades-logica-de-progamacao)
+---
+
+### ◈ Atividades de Lógica de Programação — Portugol & Python
+
+Coleção de atividades práticas desenvolvidas ao longo do curso técnico, propostas pela professora conforme avançávamos nos conteúdos de lógica de programação.
+
+Os exercícios envolvem a aplicação de conceitos fundamentais, contribuindo para o desenvolvimento do raciocínio lógico e da capacidade de resolver problemas por meio da programação.
+
+**↳ Repositório:** [atividades-logica-de-progamacao](https://github.com/Jonatas-Pinheiro/atividades-logica-de-progamacao)
 
 ```text
 ┌──────────────────────────────────────────────┐
